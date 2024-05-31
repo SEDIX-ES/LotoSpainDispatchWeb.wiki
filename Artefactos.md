@@ -11,7 +11,8 @@ También creado con Angular, este artefacto hace de interfaz entre el usuario y 
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/de8b3847-83be-41f4-b55c-7a93fbfa82a4)
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/f5b5446f-9845-46ab-822d-08859d6a39e0)
 
-#API despacho
+# API despacho
+
 En este caso, el API esta creada utilizando .NET Core, para ofrecernos un sistema robusto que nos permita agregar tanto los boletos como las noticias. Al ser un rest API no tiene interfaz.
 
 # Backoffice resultados
@@ -21,3 +22,6 @@ En este caso, el API esta creada utilizando .NET Core, para ofrecernos un sistem
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/06418e07-5bcd-43a4-a2ff-147e260e1068)
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/fac1f53b-5763-404e-9904-f469e9caaf5e)
 
+# API resultados
+
+Segunda API creada en .NET Core, encargada de toda la lógica necesaria para guardar los ganadores y botes de los sorteos
