@@ -1,4 +1,2 @@
-Welcome to the LotoSpainDispatchWeb wiki!
-
-# ¿Qué es LotoSpainDispatchWeb?
-Creado utilizando el framework Angular, LotoSpain 
+# ¿Qué es LotoSpain?
+Este proyecto es una aplicación web moderna desarrollada con Angular en el frontend y .NET Core en el backend, diseñada para gestionar eficientemente el despacho de lotería en una administración. La aplicación permite la administración integral de las ventas de lotería, incluyendo la gestión de billetes, la asignación de números, y el seguimiento de premios. Utilizando Angular, se proporciona una interfaz de usuario dinámica y receptiva, mientras que el backend en .NET Core garantiza un rendimiento robusto y seguro, facilitando las operaciones diarias y mejorando la experiencia tanto para los empleados como para los clientes de la administración de lotería.
