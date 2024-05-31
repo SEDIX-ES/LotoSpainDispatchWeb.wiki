@@ -109,9 +109,27 @@ Al igual que en Angular, se necesita cambiar la version del sdk necesario y el n
 
 # Crear servicio Cloud Run
 
-Accedemos a la página del proyecto creado en Google cloud y dentro del menú hamburguesa seleccionamos la opción Cloud Run.
+Se accede a la página del proyecto creado en Google Cloud y dentro del menú hamburguesa se selecciona la opción Cloud Run.
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/ca57bad0-4d8e-458a-9d9c-7e7b94c0832d)
 
-Una vez dentro, seleccionamos la opción 
-![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/ea9a6dfa-8806-418d-9237-459d823b88c3) con la cual generaremos una nueva instancia de cloud run.
+Una vez dentro, se selecciona la opción 
+![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/ea9a6dfa-8806-418d-9237-459d823b88c3) , lo cual enviará a un nuevo formulario.
+
+En el formulario, se selecciona la opción "Implementar continuamente a partir de un repositorio". Al hacer esto, se mostrará un nuevo botón 
+![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/688ce6e1-5232-4b52-91e1-2a548a2fd5fd) con el que se podrá agregar la API de Cloud Build al repositorio y seleccionarlo como punto de inicio del aplicativo, asegurándose de seleccionar Dockerfile como tipo de compilación. 
+
+Una vez seleccionado el repositorio, se cumplimenta el formulario, recordando siempre activar la opción 
+![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/c191f19b-17c4-4d04-ab61-a668b3e51997) para que cualquier dispositivo pueda acceder al artefacto.
+
+En este momento el proceso fallará, ya que por defecto Cloud run busca los archivos de configuración en una ubicación intercalada. Para cambiar esto, se debe entrar a la opción 
+![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/8c281999-78e1-4b5b-9af1-9828e1b71a82)
+
+Una vez dentro, se busca la opción de ubicación, se selecciona repositorio y se guardan los cambios.
+![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/01af7322-4071-47a3-acaf-820ef09efbdf)
+
+# Creación del repositorio del artefacto
+
+Otro de los puntos en los que fallará el despliegue será porque Cloud Run no puede crear un repositorio para el artefacto. Por ello, se debe buscar Artifact Registry y generar un nuevo repositorio de tipo Docker.
+
+
 
