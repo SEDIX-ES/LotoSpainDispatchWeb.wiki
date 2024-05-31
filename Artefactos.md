@@ -17,7 +17,7 @@ En este caso, el API esta creada utilizando .NET Core, para ofrecernos un sistem
 
 # Backoffice resultados
 
-Último artefacto creado con Angular, es una interfaz que permite al usuario registrar ganadores y botes de 10 sorteos distintos.
+Último artefacto creado con Angular, interfaz que permite al usuario registrar ganadores y botes de 10 sorteos distintos.
 
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/06418e07-5bcd-43a4-a2ff-147e260e1068)
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/fac1f53b-5763-404e-9904-f469e9caaf5e)
