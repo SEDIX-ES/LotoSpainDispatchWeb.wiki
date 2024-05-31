@@ -1,0 +1,1 @@
+Aquí irá la documentación relacionada con el aspecto técnico
