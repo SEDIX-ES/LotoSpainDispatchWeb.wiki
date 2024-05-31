@@ -2,7 +2,7 @@ A continuación se describen los pasos a seguir para el despliegue de los distin
 
 # Creación de archivos cloudbuild.yaml y Dockerfile
 
-Para el correcto despliegue del artefacto necesitamos dos archivos de configuración. El archivo Dockerfile contiene el código necesario para que el contenedor docker en el que se desplegará nuestro aplicativo esté bien configurado mientras que el cloudbuild.yaml contiene las instrucciones que debe seguir el proceso de despliegue. A continuación se muestran dos ejemplos de archivos de configuración para Angular y .NET Core.
+Para el correcto despliegue del artefacto se necesitan dos archivos de configuración. El archivo Dockerfile contiene el código necesario para que el contenedor docker en el que se desplegará el aplicativo esté bien configurado mientras que el cloudbuild.yaml contiene las instrucciones que debe seguir el proceso de despliegue. A continuación se muestran dos ejemplos de archivos de configuración para Angular y .NET Core.
 
 ## Angular
 
