@@ -43,7 +43,6 @@ images:
 WORKDIR /source
 
 COPY package*.json ./
-#Run ci only for the production dependencies
 RUN npm ci
 
 COPY . .
