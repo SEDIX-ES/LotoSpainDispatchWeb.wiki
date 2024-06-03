@@ -46,10 +46,15 @@ COPY package*.json ./
 RUN npm ci
 
 COPY . .
+
 RUN npm run build --prod
+
 FROM nginx:alpine
+
 COPY --from=build /source/dist/NOMBRE_APP /usr/share/nginx/html
+
 COPY default.conf /etc/nginx/conf.d/default.conf
+
 RUN cat /etc/nginx/conf.d/default.conf`
 
 En este caso se debe modificar tanto la versión de node necesaria como el nombre de la carpeta generada al compilar.
