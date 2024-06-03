@@ -1,6 +1,6 @@
 # Web de despacho
 
-Este artefacto, creado con Angular, es el sitio público al que accederán los clientes. En este aplicativo cuenta con la información de la administración, una pestaña de compra de boletos de lotería de navidad y reyes, comprobación de resultados de hasta 10 sorteos y las últimas noticias publicadas por el administrador. A continuación se muestra la landing page, primera página que veremos al acceder al sitio web.
+Este artefacto, creado con Angular, es el sitio público al que accederán los clientes. Este aplicativo cuenta con la información de la administración, una pestaña de compra de boletos de lotería de navidad y reyes, comprobación de resultados de hasta 10 sorteos y las últimas noticias publicadas por el administrador. A continuación se muestra la landing page, primera página que veremos al acceder al sitio web.
 
 ![image](https://github.com/SEDIX-ES/LotoSpainDispatchWeb/assets/81935216/6c5bdab5-ffd9-48fd-b309-7997bbbf5346)
 
@@ -24,4 +24,4 @@ En este caso, el API esta creada utilizando .NET Core, para ofrecernos un sistem
 
 # API resultados
 
-Segunda API creada en .NET Core, encargada de toda la lógica necesaria para guardar los ganadores y botes de los sorteos
+Segunda API creada en .NET Core, encargada de toda la lógica necesaria para guardar los ganadores y botes de los sorteos.
