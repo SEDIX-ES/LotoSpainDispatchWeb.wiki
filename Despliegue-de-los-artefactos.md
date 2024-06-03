@@ -131,7 +131,7 @@ Una vez dentro, se busca la opción de ubicación, se selecciona repositorio y s
 
 # Creación del repositorio del artefacto
 
-Otro de los puntos en los que fallará el despliegue será porque Cloud Run no puede crear un repositorio para el artefacto. Por ello, se debe buscar Artifact Registry y generar un nuevo repositorio de tipo Docker.
+Otro de los puntos en los que fallará el despliegue será porque Cloud Run no puede crear un repositorio para el artefacto. Por ello, se debe buscar Artifact Registry y generar un nuevo repositorio de tipo Docker, siempre teniendo la precaución de nombrarlo de la misma manera que el artefacto.
 
 
 
